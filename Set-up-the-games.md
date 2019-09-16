@@ -1,0 +1,1 @@
+You want to play the game on your local machine? No problem, the following steps describe how to get this.
